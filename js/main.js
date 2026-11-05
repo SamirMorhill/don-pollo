@@ -317,20 +317,18 @@
 
   /* ===================================================================
      8. APARICIÓN SUAVE AL HACER SCROLL
-     (el CSS ya la desactiva si la persona pidió menos movimiento)
+     Sin soporte o con "reducir movimiento" no se agrega .reveal-on: todo queda visible.
      =================================================================== */
   (function reveal() {
     var items = $$('[data-reveal]');
     if (!items.length) return;
-    if (!hasIO || reduceMotion) {
-      items.forEach(function (el) { el.classList.add('is-visible'); });
-      return;
-    }
+    if (!hasIO || reduceMotion) return;
+    document.documentElement.classList.add('reveal-on');
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); }
       });
-    }, { threshold: 0.15 });
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
     items.forEach(function (el) { io.observe(el); });
   })();
 })();

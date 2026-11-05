@@ -1,346 +1,708 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <!-- SEO: reemplazá [COMPLETAR ciudad] por la ciudad real en title, description y og:* -->
-  <title>Don Pollo | Pollería en [COMPLETAR ciudad]</title>
-  <meta name="description" content="Don Pollo, pollería en [COMPLETAR ciudad]. Pollo fresco, cortes a pedido y producción propia: hamburguesas, albóndigas y kipes de pollo. Pedí por WhatsApp.">
-  <meta name="theme-color" content="#141414">
-  <!-- Cuando tengas dominio, agregá: <link rel="canonical" href="https://TU-DOMINIO.com/"> y og:url -->
+    <!-- SEO: reemplazá [COMPLETAR ciudad] por la ciudad real en title, description y og:* -->
+    <title>Don Pollo | Pollería</title>
+    <meta
+      name="description"
+      content="Don Pollo, pollería en [COMPLETAR ciudad]. Pollo fresco, cortes a pedido y producción propia: hamburguesas, albóndigas y kipes de pollo. Pedí por WhatsApp."
+    />
+    <meta name="theme-color" content="#141414" />
+    <!-- Cuando tengas dominio, agregá: <link rel="canonical" href="https://TU-DOMINIO.com/"> y og:url -->
 
-  <!-- Open Graph / Twitter Card (para compartir en WhatsApp, Facebook, etc.) -->
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="es_AR">
-  <meta property="og:site_name" content="Don Pollo">
-  <meta property="og:title" content="Don Pollo | Pollería en [COMPLETAR ciudad]">
-  <meta property="og:description" content="Pollo fresco, cortes a pedido y producción propia. Pedí por WhatsApp.">
-  <meta property="og:image" content="img/og-image.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Logo de Don Pollo">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Don Pollo | Pollería en [COMPLETAR ciudad]">
-  <meta name="twitter:description" content="Pollo fresco, cortes a pedido y producción propia. Pedí por WhatsApp.">
-  <meta name="twitter:image" content="img/og-image.jpg">
+    <!-- Open Graph / Twitter Card (para compartir en WhatsApp, Facebook, etc.) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:site_name" content="Don Pollo" />
+    <meta
+      property="og:title"
+      content="Don Pollo | Pollería en [COMPLETAR ciudad]"
+    />
+    <meta
+      property="og:description"
+      content="Pollo fresco, cortes a pedido y producción propia. Pedí por WhatsApp."
+    />
+    <meta property="og:image" content="img/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Logo de Don Pollo" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Don Pollo | Pollería en [COMPLETAR ciudad]"
+    />
+    <meta
+      name="twitter:description"
+      content="Pollo fresco, cortes a pedido y producción propia. Pedí por WhatsApp."
+    />
+    <meta name="twitter:image" content="img/og-image.jpg" />
 
-  <!-- Favicon -->
-  <link rel="icon" href="img/favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
-  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <!-- Favicon -->
+    <link rel="icon" href="img/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
 
-  <!-- Tipografías (2 familias, pocos pesos, font-display: swap) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;800&display=swap">
+    <!-- Tipografías (2 familias, pocos pesos, font-display: swap) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;800&display=swap"
+    />
 
-  <link rel="preload" as="image" href="img/logo.webp" type="image/webp">
-  <link rel="stylesheet" href="css/styles.css">
+    <link rel="preload" as="image" href="img/logo.webp" type="image/webp" />
+    <link rel="stylesheet" href="css/styles.css" />
 
-  <!-- Marca "js" para que el CSS active menú plegable y animaciones solo si hay JavaScript -->
-  <script>document.documentElement.classList.add('js');</script>
+    <!-- Marca "js" para que el CSS active menú plegable y animaciones solo si hay JavaScript -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
 
-  <!-- Datos estructurados: SOLO datos reales. Agregá address, telephone y openingHours cuando los tengas. -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Don Pollo",
-    "description": "Pollería: pollo fresco, cortes a pedido y producción propia (hamburguesas, albóndigas y kipes de pollo).",
-    "image": "img/og-image.jpg"
-  }
-  </script>
-</head>
+    <!-- Datos estructurados: SOLO datos reales. Agregá address, telephone y openingHours cuando los tengas. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Don Pollo",
+        "description": "Pollería: pollo fresco, cortes a pedido y producción propia (hamburguesas, albóndigas y kipes de pollo).",
+        "image": "img/og-image.jpg"
+      }
+    </script>
+  </head>
 
-<body id="top">
+  <body id="top">
+    <!-- Íconos (sprite SVG reutilizable) -->
+    <svg
+      width="0"
+      height="0"
+      style="position: absolute"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" />
+      </symbol>
+      <symbol id="i-fresh" viewBox="0 0 24 24">
+        <path d="M22 11.1V12a10 10 0 1 1-5.9-9.1M22 4 12 14l-3-3" />
+      </symbol>
+      <symbol id="i-cuts" viewBox="0 0 24 24">
+        <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" />
+      </symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24">
+        <path d="M3 7h11v9H3zM14 10h4l3 3v3h-7" />
+        <circle cx="7" cy="18.5" r="1.8" />
+        <circle cx="17" cy="18.5" r="1.8" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="M20 6 9 17l-5-5" />
+      </symbol>
+      <symbol id="i-left" viewBox="0 0 24 24">
+        <path d="M15 6l-6 6 6 6" />
+      </symbol>
+      <symbol id="i-right" viewBox="0 0 24 24">
+        <path d="M9 6l6 6-6 6" />
+      </symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" /></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6" /></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M4 7h16M4 12h16M4 17h16" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6 6 18" />
+      </symbol>
+    </svg>
 
-  <!-- Íconos (sprite SVG reutilizable) -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
-    <symbol id="i-fresh" viewBox="0 0 24 24"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1M22 4 12 14l-3-3"/></symbol>
-    <symbol id="i-cuts" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
-    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18.5" r="1.8"/><circle cx="17" cy="18.5" r="1.8"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
-    <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
-    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
-    <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
-    <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
-    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
-  </svg>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
-
-  <!-- ============ 1. NAVEGACIÓN ============ -->
-  <header class="site-header">
-    <div class="container header__inner">
-      <a class="brand" href="#top" aria-label="Don Pollo, ir al inicio">
-        <img class="brand__logo" src="img/logooriginal.png" width="500" height="500" alt="">
-      </a>
-
-      <nav class="nav" id="menu" aria-label="Principal">
-        <ul class="nav__list">
-          <li><a href="#servicios">Servicios</a></li>
-          <li><a href="#productos">Productos</a></li>
-          <li><a href="#nosotros">Quiénes somos</a></li>
-          <li><a href="#preguntas">Preguntas</a></li>
-          <li><a href="#contacto">Contacto</a></li>
-        </ul>
-      </nav>
-
-      <div class="header__actions">
-        <a class="btn btn--sm btn--yellow" data-whatsapp target="_blank" rel="noopener" href="#contacto">
-          <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
-          WhatsApp
+    <!-- ============ 1. NAVEGACIÓN ============ -->
+    <header class="site-header">
+      <div class="container header__inner">
+        <a class="brand" href="#top" aria-label="Don Pollo, ir al inicio">
+          <img
+            class="brand__logo"
+            src="img/logooriginal.png"
+            width="500"
+            height="500"
+            alt=""
+          />
         </a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
-          <svg class="icon icon--open" aria-hidden="true"><use href="#i-menu"/></svg>
-          <svg class="icon icon--close" aria-hidden="true"><use href="#i-close"/></svg>
-        </button>
+
+        <nav class="nav" id="menu" aria-label="Principal">
+          <ul class="nav__list">
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#nosotros">Quiénes somos</a></li>
+            <li><a href="#preguntas">Preguntas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <a
+            class="btn btn--sm btn--yellow"
+            data-whatsapp
+            target="_blank"
+            rel="noopener"
+            href="#contacto"
+          >
+            <svg class="icon" aria-hidden="true"><use href="#i-chat" /></svg>
+            WhatsApp
+          </a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="menu"
+            aria-label="Abrir menú"
+          >
+            <svg class="icon icon--open" aria-hidden="true">
+              <use href="#i-menu" />
+            </svg>
+            <svg class="icon icon--close" aria-hidden="true">
+              <use href="#i-close" />
+            </svg>
+          </button>
+        </div>
       </div>
-    </div>
-  </header>
+    </header>
 
-  <main id="contenido">
+    <main id="contenido">
+      <!-- ============ 2. INICIO (HERO) ============ -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero__inner">
+          <div class="hero__text">
+            <p class="chip">
+              Pollería · <span class="todo">Alderetes, Tucumán</span>
+            </p>
+            <h1 class="display hero__title" id="hero-title">
+              Pollo <span class="accent">fresco</span> para tu mesa, todos los
+              días.
+            </h1>
+            <p class="hero__lead">
+              Escribinos por WhatsApp, armamos tu pedido y lo tenés listo sin
+              vueltas.
+            </p>
+            <div class="hero__cta">
+              <a
+                class="btn btn--lg btn--dark"
+                data-whatsapp
+                target="_blank"
+                rel="noopener"
+                href="#contacto"
+              >
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-chat" />
+                </svg>
+                Escribinos por WhatsApp
+              </a>
+              <a class="btn btn--lg btn--outline" href="#servicios"
+                >Ver servicios</a
+              >
+            </div>
+          </div>
+          <div class="hero__logo">
+            <img
+              src="img/logo.webp"
+              width="800"
+              height="800"
+              fetchpriority="high"
+              alt="Logo de Don Pollo: un gallo rojo y una luna dorada"
+            />
+          </div>
+        </div>
+      </section>
 
-    <!-- ============ 2. INICIO (HERO) ============ -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero__inner">
-        <div class="hero__text">
-          <p class="chip">Pollería · <span class="todo">[COMPLETAR ciudad]</span></p>
-          <h1 class="display hero__title" id="hero-title">Pollo <span class="accent">fresco</span> para tu mesa, todos los días.</h1>
-          <p class="hero__lead">Escribinos por WhatsApp, armamos tu pedido y lo tenés listo sin vueltas.</p>
-          <div class="hero__cta">
-            <a class="btn btn--lg btn--dark" data-whatsapp target="_blank" rel="noopener" href="#contacto">
-              <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
+      <!-- ============ 3. SERVICIOS ============ -->
+      <section class="section" id="servicios" aria-labelledby="servicios-title">
+        <div class="container">
+          <p class="eyebrow" data-reveal>Servicios</p>
+          <h2 class="display section__title" id="servicios-title" data-reveal>
+            Lo que tenemos para vos
+          </h2>
+
+          <ul class="cards">
+            <li class="card" data-reveal>
+              <span class="card__icon"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-fresh" /></svg
+              ></span>
+              <h3>Pollo fresco</h3>
+              <p>Entero o en cortes, siempre del día.</p>
+            </li>
+            <li class="card" data-reveal>
+              <span class="card__icon"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-cuts" /></svg
+              ></span>
+              <h3>Cortes a pedido</h3>
+              <p>Contanos cómo lo necesitás y te lo preparamos.</p>
+            </li>
+            <li class="card" data-reveal>
+              <span class="card__icon"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-chat" /></svg
+              ></span>
+              <h3>Pedidos por WhatsApp</h3>
+              <p>Escribinos y te avisamos cuando esté listo.</p>
+            </li>
+            <li class="card" data-reveal>
+              <span class="card__icon"
+                ><svg class="icon" aria-hidden="true">
+                  <use href="#i-truck" /></svg
+              ></span>
+              <h3>Retiro y entrega</h3>
+              <p>
+                Pasá a buscarlo o consultá por envío a
+                <span class="todo">[COMPLETAR zona]</span>.
+              </p>
+            </li>
+          </ul>
+
+          <a
+            class="btn btn--lg btn--red section__cta"
+            data-whatsapp
+            target="_blank"
+            rel="noopener"
+            href="#contacto"
+            >Consultar por WhatsApp</a
+          >
+        </div>
+      </section>
+
+      <!-- ============ PRODUCTOS (carrusel + listas) ============ -->
+      <section
+        class="section section--tint"
+        id="productos"
+        aria-labelledby="productos-title"
+      >
+        <div class="container">
+          <p class="eyebrow" data-reveal>Productos</p>
+          <h2 class="display section__title" id="productos-title" data-reveal>
+            Pollo y mucho más
+          </h2>
+          <p class="section__lead" data-reveal>
+            Todo lo que necesitás para tu mesa, del pollo a lo que elaboramos en
+            casa.
+          </p>
+
+          <!-- Carrusel: scroll-snap nativo (funciona deslizando aunque falle el JS); main.js agrega flechas y puntos -->
+          <div
+            class="carousel"
+            data-reveal="zoom"
+            role="region"
+            aria-roledescription="carrusel"
+            aria-label="Fotos de nuestros productos"
+            data-carousel
+          >
+            <ul
+              class="carousel__track"
+              tabindex="0"
+              aria-label="Fotos de productos. Deslizá para ver más."
+            >
+              <li
+                class="carousel__slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="1 de 7"
+              >
+                <img
+                  src="img/producto-vitrina.webp"
+                  width="1100"
+                  height="618"
+                  alt="Vitrina de Don Pollo con pollos enteros, trozados, alitas, albóndigas, hamburguesas y kipes"
+                />
+                <p class="carousel__caption">Nuestra vitrina</p>
+              </li>
+              <li
+                class="carousel__slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="2 de 7"
+              >
+                <img
+                  src="img/producto-albondigas.webp"
+                  width="1100"
+                  height="619"
+                  loading="lazy"
+                  alt="Bandeja con albóndigas caseras listas para cocinar"
+                />
+                <p class="carousel__caption">Albóndigas de la casa</p>
+              </li>
+              <li
+                class="carousel__slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="3 de 7"
+              >
+                <img
+                  src="img/producto-alitas.webp"
+                  width="1100"
+                  height="845"
+                  loading="lazy"
+                  alt="Bandeja con alitas de pollo frescas"
+                  class="pos-low"
+                />
+                <p class="carousel__caption">Alitas frescas</p>
+              </li>
+              <li
+                class="carousel__slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="4 de 7"
+              >
+                <img
+                  src="img/producto-milanesas.webp"
+                  width="1100"
+                  height="618"
+                  loading="lazy"
+                  alt="Vitrina con milanesas empanadas y bandejas de pollo fresco"
+                />
+                <p class="carousel__caption">Milanesas y pollo fresco</p>
+              </li>
+              <li
+                class="carousel__slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="5 de 7"
+              >
+                <img
+                  src="img/producto-parrilla.webp"
+                  width="513"
+                  height="626"
+                  loading="lazy"
+                  alt="Pollos enteros dorándose sobre la parrilla"
+                />
+                <p class="carousel__caption">Pollo a la parrilla</p>
+              </li>
+              <li
+                class="carousel__slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="6 de 7"
+              >
+                <img
+                  src="img/producto-casa.webp"
+                  width="1100"
+                  height="618"
+                  loading="lazy"
+                  alt="Bandeja con hamburguesas, albóndigas, kipes y embutidos caseros"
+                />
+                <p class="carousel__caption">Producción de la casa</p>
+              </li>
+              <li
+                class="carousel__slide"
+                role="group"
+                aria-roledescription="diapositiva"
+                aria-label="7 de 7"
+              >
+                <img
+                  src="img/producto-supremas-plato.webp"
+                  width="600"
+                  height="675"
+                  loading="lazy"
+                  alt="Plato con supremas de pollo doradas"
+                />
+                <p class="carousel__caption">Supremas en tu mesa</p>
+              </li>
+            </ul>
+            <!-- main.js completa los controles -->
+            <div class="carousel__controls" hidden>
+              <button
+                class="carousel__btn carousel__btn--prev"
+                type="button"
+                aria-label="Foto anterior"
+              >
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-left" />
+                </svg>
+              </button>
+              <button
+                class="carousel__btn carousel__btn--next"
+                type="button"
+                aria-label="Foto siguiente"
+              >
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-right" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div
+            class="carousel__dots"
+            data-reveal
+            data-carousel-dots
+            hidden
+          ></div>
+
+          <div class="products">
+            <div class="product-box" data-reveal>
+              <h3 class="badge">Pollos y derivados</h3>
+              <ul class="tags">
+                <li>Pollo entero</li>
+                <li>Pechuga</li>
+                <li>Muslos y patas</li>
+                <li>Alitas</li>
+                <li>Menudencias</li>
+                <li><span class="todo">[COMPLETAR]</span></li>
+              </ul>
+            </div>
+            <div class="product-box product-box--home" data-reveal>
+              <h3 class="badge badge--yellow">Producción de la casa</h3>
+              <p>
+                Elaborados por nosotros en el local.
+                <span class="todo"
+                  >[COMPLETAR: una línea sobre cómo los preparan]</span
+                >.
+              </p>
+              <ul class="tags">
+                <li>Hamburguesas de pollo</li>
+                <li>Albóndigas de pollo</li>
+                <li>Kipes de pollo</li>
+                <li>Kipes de pollo rellenos con queso</li>
+              </ul>
+            </div>
+          </div>
+
+          <div data-reveal>
+            <a
+              class="btn btn--lg btn--dark section__cta"
+              data-whatsapp
+              target="_blank"
+              rel="noopener"
+              href="#contacto"
+              >Consultar por WhatsApp</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 4. QUIÉNES SOMOS ============ -->
+      <section
+        class="section section--dark"
+        id="nosotros"
+        aria-labelledby="nosotros-title"
+      >
+        <div class="container about">
+          <!-- Reemplazá este recuadro por la foto: <img src="img/local.webp" width="…" height="…" loading="lazy" alt="…"> -->
+          <div
+            class="about__photo"
+            data-reveal="left"
+            role="img"
+            aria-label="Espacio reservado para una foto del local o del equipo"
+          >
+            <span class="todo">Foto del local o del equipo [COMPLETAR]</span>
+          </div>
+          <div class="about__text" data-reveal="right">
+            <p class="eyebrow eyebrow--yellow">Quiénes somos</p>
+            <h2
+              class="display section__title section__title--yellow"
+              id="nosotros-title"
+            >
+              Una pollería cerca tuyo
+            </h2>
+            <p>
+              Somos Don Pollo.
+              <span class="todo"
+                >[COMPLETAR: contá en 2 a 4 líneas la historia del local y cómo
+                atienden]</span
+              >. Producto fresco y trato cercano.
+            </p>
+            <ul class="checks">
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-check" /></svg
+                ><span
+                  ><strong>Experiencia:</strong>
+                  <span class="todo">[COMPLETAR]</span> años en el rubro.</span
+                >
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-check" /></svg
+                ><span
+                  ><strong>Forma de trabajo:</strong> producto fresco y pedidos
+                  claros por WhatsApp.</span
+                >
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true">
+                  <use href="#i-check" /></svg
+                ><span
+                  ><strong>Zona de atención:</strong>
+                  <span class="todo">[COMPLETAR barrio o ciudad]</span>.</span
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 5. PREGUNTAS FRECUENTES ============ -->
+      <section class="section" id="preguntas" aria-labelledby="preguntas-title">
+        <div class="container container--narrow">
+          <p class="eyebrow" data-reveal>Preguntas frecuentes</p>
+          <h2 class="display section__title" id="preguntas-title" data-reveal>
+            Antes de escribirnos
+          </h2>
+
+          <!-- Acordeón nativo <details name="faq">: se abre con teclado (Enter/Espacio) y toque, y solo uno a la vez -->
+          <div class="faq">
+            <details data-reveal name="faq" open>
+              <summary>¿Cómo hago mi pedido?</summary>
+              <p>
+                Escribinos por WhatsApp, contanos qué necesitás y te
+                confirmamos. Es rápido.
+              </p>
+            </details>
+            <details data-reveal name="faq">
+              <summary>¿Cuáles son los horarios?</summary>
+              <p>
+                <span class="todo">[COMPLETAR días y horarios de atención]</span
+                >.
+              </p>
+            </details>
+            <details data-reveal name="faq">
+              <summary>¿Hacen envíos?</summary>
+              <p>
+                <span class="todo"
+                  >[COMPLETAR: zonas de envío o solo retiro en el local]</span
+                >.
+              </p>
+            </details>
+            <details data-reveal name="faq">
+              <summary>¿Puedo pedir cortes específicos?</summary>
+              <p>
+                Sí. Contanos qué cortes y cantidades querés y lo preparamos.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 6. CONTACTO ============ -->
+      <section
+        class="section section--red"
+        id="contacto"
+        aria-labelledby="contacto-title"
+      >
+        <div class="container contact">
+          <div class="contact__text" data-reveal="left">
+            <h2 class="display contact__title" id="contacto-title">
+              ¿Hacemos tu pedido?
+            </h2>
+            <p class="contact__lead">
+              La forma más rápida es WhatsApp. También podés dejarnos tu mensaje
+              en el formulario.
+            </p>
+            <a
+              class="btn btn--lg btn--yellow btn--bordered"
+              data-whatsapp
+              target="_blank"
+              rel="noopener"
+              href="#contacto"
+            >
+              <svg class="icon" aria-hidden="true"><use href="#i-chat" /></svg>
               Escribinos por WhatsApp
             </a>
-            <a class="btn btn--lg btn--outline" href="#servicios">Ver servicios</a>
-          </div>
-        </div>
-        <div class="hero__logo">
-          <img src="img/logo.webp" width="800" height="800" fetchpriority="high"
-               alt="Logo de Don Pollo: un gallo rojo y una luna dorada">
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 3. SERVICIOS ============ -->
-    <section class="section" id="servicios" aria-labelledby="servicios-title">
-      <div class="container">
-        <p class="eyebrow">Servicios</p>
-        <h2 class="display section__title" id="servicios-title">Lo que tenemos para vos</h2>
-
-        <ul class="cards">
-          <li class="card" data-reveal>
-            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-fresh"/></svg></span>
-            <h3>Pollo fresco</h3>
-            <p>Entero o en cortes, siempre del día.</p>
-          </li>
-          <li class="card" data-reveal>
-            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-cuts"/></svg></span>
-            <h3>Cortes a pedido</h3>
-            <p>Contanos cómo lo necesitás y te lo preparamos.</p>
-          </li>
-          <li class="card" data-reveal>
-            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span>
-            <h3>Pedidos por WhatsApp</h3>
-            <p>Escribinos y te avisamos cuando esté listo.</p>
-          </li>
-          <li class="card" data-reveal>
-            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-truck"/></svg></span>
-            <h3>Retiro y entrega</h3>
-            <p>Pasá a buscarlo o consultá por envío a <span class="todo">[COMPLETAR zona]</span>.</p>
-          </li>
-        </ul>
-
-        <a class="btn btn--lg btn--red section__cta" data-whatsapp target="_blank" rel="noopener" href="#contacto">Consultar por WhatsApp</a>
-      </div>
-    </section>
-
-    <!-- ============ PRODUCTOS (carrusel + listas) ============ -->
-    <section class="section section--tint" id="productos" aria-labelledby="productos-title">
-      <div class="container">
-        <p class="eyebrow">Productos</p>
-        <h2 class="display section__title" id="productos-title">Pollo y mucho más</h2>
-        <p class="section__lead">Todo lo que necesitás para tu mesa, del pollo a lo que elaboramos en casa.</p>
-
-        <!-- Carrusel: scroll-snap nativo (funciona deslizando aunque falle el JS); main.js agrega flechas y puntos -->
-        <div class="carousel" role="region" aria-roledescription="carrusel" aria-label="Fotos de nuestros productos" data-carousel>
-          <ul class="carousel__track" tabindex="0" aria-label="Fotos de productos. Deslizá para ver más.">
-            <li class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="1 de 7">
-              <img src="img/producto-vitrina.webp" width="1100" height="618" alt="Vitrina de Don Pollo con pollos enteros, trozados, alitas, albóndigas, hamburguesas y kipes">
-              <p class="carousel__caption">Nuestra vitrina</p>
-            </li>
-            <li class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 7">
-              <img src="img/producto-albondigas.webp" width="1100" height="619" loading="lazy" alt="Bandeja con albóndigas caseras listas para cocinar">
-              <p class="carousel__caption">Albóndigas de la casa</p>
-            </li>
-            <li class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 7">
-              <img src="img/producto-alitas.webp" width="1100" height="845" loading="lazy" alt="Bandeja con alitas de pollo frescas" class="pos-low">
-              <p class="carousel__caption">Alitas frescas</p>
-            </li>
-            <li class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="4 de 7">
-              <img src="img/producto-milanesas.webp" width="1100" height="618" loading="lazy" alt="Vitrina con milanesas empanadas y bandejas de pollo fresco">
-              <p class="carousel__caption">Milanesas y pollo fresco</p>
-            </li>
-            <li class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="5 de 7">
-              <img src="img/producto-parrilla.webp" width="513" height="626" loading="lazy" alt="Pollos enteros dorándose sobre la parrilla">
-              <p class="carousel__caption">Pollo a la parrilla</p>
-            </li>
-            <li class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="6 de 7">
-              <img src="img/producto-casa.webp" width="1100" height="618" loading="lazy" alt="Bandeja con hamburguesas, albóndigas, kipes y embutidos caseros">
-              <p class="carousel__caption">Producción de la casa</p>
-            </li>
-            <li class="carousel__slide" role="group" aria-roledescription="diapositiva" aria-label="7 de 7">
-              <img src="img/producto-supremas-plato.webp" width="600" height="675" loading="lazy" alt="Plato con supremas de pollo doradas">
-              <p class="carousel__caption">Supremas en tu mesa</p>
-            </li>
-          </ul>
-          <!-- main.js completa los controles -->
-          <div class="carousel__controls" hidden>
-            <button class="carousel__btn carousel__btn--prev" type="button" aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
-            <button class="carousel__btn carousel__btn--next" type="button" aria-label="Foto siguiente"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
-          </div>
-        </div>
-        <div class="carousel__dots" data-carousel-dots hidden></div>
-
-        <div class="products">
-          <div class="product-box">
-            <h3 class="badge">Pollos y derivados</h3>
-            <ul class="tags">
-              <li>Pollo entero</li>
-              <li>Pechuga</li>
-              <li>Muslos y patas</li>
-              <li>Alitas</li>
-              <li>Menudencias</li>
-              <li><span class="todo">[COMPLETAR]</span></li>
-            </ul>
-          </div>
-          <div class="product-box product-box--home">
-            <h3 class="badge badge--yellow">Producción de la casa</h3>
-            <p>Elaborados por nosotros en el local. <span class="todo">[COMPLETAR: una línea sobre cómo los preparan]</span>.</p>
-            <ul class="tags">
-              <li>Hamburguesas de pollo</li>
-              <li>Albóndigas de pollo</li>
-              <li>Kipes de pollo</li>
-              <li>Kipes de pollo rellenos con queso</li>
-            </ul>
-          </div>
-        </div>
-
-        <a class="btn btn--lg btn--dark section__cta" data-whatsapp target="_blank" rel="noopener" href="#contacto">Consultar por WhatsApp</a>
-      </div>
-    </section>
-
-    <!-- ============ 4. QUIÉNES SOMOS ============ -->
-    <section class="section section--dark" id="nosotros" aria-labelledby="nosotros-title">
-      <div class="container about">
-        <!-- Reemplazá este recuadro por la foto: <img src="img/local.webp" width="…" height="…" loading="lazy" alt="…"> -->
-        <div class="about__photo" role="img" aria-label="Espacio reservado para una foto del local o del equipo">
-          <span class="todo">Foto del local o del equipo [COMPLETAR]</span>
-        </div>
-        <div class="about__text">
-          <p class="eyebrow eyebrow--yellow">Quiénes somos</p>
-          <h2 class="display section__title section__title--yellow" id="nosotros-title">Una pollería cerca tuyo</h2>
-          <p>Somos Don Pollo. <span class="todo">[COMPLETAR: contá en 2 a 4 líneas la historia del local y cómo atienden]</span>. Producto fresco y trato cercano.</p>
-          <ul class="checks">
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Experiencia:</strong> <span class="todo">[COMPLETAR]</span> años en el rubro.</span></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Forma de trabajo:</strong> producto fresco y pedidos claros por WhatsApp.</span></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Zona de atención:</strong> <span class="todo">[COMPLETAR barrio o ciudad]</span>.</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 5. PREGUNTAS FRECUENTES ============ -->
-    <section class="section" id="preguntas" aria-labelledby="preguntas-title">
-      <div class="container container--narrow">
-        <p class="eyebrow">Preguntas frecuentes</p>
-        <h2 class="display section__title" id="preguntas-title">Antes de escribirnos</h2>
-
-        <!-- Acordeón nativo <details name="faq">: se abre con teclado (Enter/Espacio) y toque, y solo uno a la vez -->
-        <div class="faq">
-          <details name="faq" open>
-            <summary>¿Cómo hago mi pedido?</summary>
-            <p>Escribinos por WhatsApp, contanos qué necesitás y te confirmamos. Es rápido.</p>
-          </details>
-          <details name="faq">
-            <summary>¿Cuáles son los horarios?</summary>
-            <p><span class="todo">[COMPLETAR días y horarios de atención]</span>.</p>
-          </details>
-          <details name="faq">
-            <summary>¿Hacen envíos?</summary>
-            <p><span class="todo">[COMPLETAR: zonas de envío o solo retiro en el local]</span>.</p>
-          </details>
-          <details name="faq">
-            <summary>¿Puedo pedir cortes específicos?</summary>
-            <p>Sí. Contanos qué cortes y cantidades querés y lo preparamos.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 6. CONTACTO ============ -->
-    <section class="section section--red" id="contacto" aria-labelledby="contacto-title">
-      <div class="container contact">
-        <div class="contact__text">
-          <h2 class="display contact__title" id="contacto-title">¿Hacemos tu pedido?</h2>
-          <p class="contact__lead">La forma más rápida es WhatsApp. También podés dejarnos tu mensaje en el formulario.</p>
-          <a class="btn btn--lg btn--yellow btn--bordered" data-whatsapp target="_blank" rel="noopener" href="#contacto">
-            <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
-            Escribinos por WhatsApp
-          </a>
-        </div>
-
-        <form class="form" id="contact-form" novalidate>
-          <label class="field">
-            <span>Nombre</span>
-            <input type="text" name="nombre" autocomplete="name" placeholder="Tu nombre" required minlength="2" aria-describedby="err-nombre">
-            <span class="field__error" id="err-nombre" hidden></span>
-          </label>
-          <label class="field">
-            <span>Email o teléfono</span>
-            <input type="text" name="contacto" autocomplete="off" placeholder="Para responderte" required aria-describedby="err-contacto">
-            <span class="field__error" id="err-contacto" hidden></span>
-          </label>
-          <label class="field">
-            <span>Mensaje</span>
-            <textarea name="mensaje" rows="4" placeholder="Contanos qué necesitás" required minlength="10" aria-describedby="err-mensaje"></textarea>
-            <span class="field__error" id="err-mensaje" hidden></span>
-          </label>
-
-          <!-- Honeypot anti-spam: los humanos no lo ven; los bots lo completan -->
-          <div class="hp" aria-hidden="true">
-            <label>No completar este campo <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
           </div>
 
-          <button class="btn btn--lg btn--dark" type="submit">Enviar consulta</button>
-          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
-        </form>
+          <form class="form" data-reveal="right" id="contact-form" novalidate>
+            <label class="field">
+              <span>Nombre</span>
+              <input
+                type="text"
+                name="nombre"
+                autocomplete="name"
+                placeholder="Tu nombre"
+                required
+                minlength="2"
+                aria-describedby="err-nombre"
+              />
+              <span class="field__error" id="err-nombre" hidden></span>
+            </label>
+            <label class="field">
+              <span>Email o teléfono</span>
+              <input
+                type="text"
+                name="contacto"
+                autocomplete="off"
+                placeholder="Para responderte"
+                required
+                aria-describedby="err-contacto"
+              />
+              <span class="field__error" id="err-contacto" hidden></span>
+            </label>
+            <label class="field">
+              <span>Mensaje</span>
+              <textarea
+                name="mensaje"
+                rows="4"
+                placeholder="Contanos qué necesitás"
+                required
+                minlength="10"
+                aria-describedby="err-mensaje"
+              ></textarea>
+              <span class="field__error" id="err-mensaje" hidden></span>
+            </label>
+
+            <!-- Honeypot anti-spam: los humanos no lo ven; los bots lo completan -->
+            <div class="hp" aria-hidden="true">
+              <label
+                >No completar este campo
+                <input
+                  type="text"
+                  name="website"
+                  tabindex="-1"
+                  autocomplete="off"
+              /></label>
+            </div>
+
+            <button class="btn btn--lg btn--dark" type="submit">
+              Enviar consulta
+            </button>
+            <p
+              class="form__status"
+              id="form-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ 7. PIE DE PÁGINA ============ -->
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <p class="display footer__brand">DON POLLO</p>
+        <ul class="footer__social" data-social hidden></ul>
+        <p class="footer__copy">
+          © <span data-year>2026</span> Don Pollo · Todos los derechos
+          reservados
+        </p>
+        <a class="btn btn--sm btn--ghost" href="#top">
+          Volver arriba
+          <svg class="icon" aria-hidden="true"><use href="#i-up" /></svg>
+        </a>
       </div>
-    </section>
-  </main>
+    </footer>
 
-  <!-- ============ 7. PIE DE PÁGINA ============ -->
-  <footer class="site-footer">
-    <div class="container footer__inner">
-      <p class="display footer__brand">DON POLLO</p>
-      <ul class="footer__social" data-social hidden></ul>
-      <p class="footer__copy">© <span data-year>2026</span> Don Pollo · Todos los derechos reservados</p>
-      <a class="btn btn--sm btn--ghost" href="#top">
-        Volver arriba
-        <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg>
-      </a>
-    </div>
-  </footer>
+    <!-- Botón flotante de WhatsApp (solo celular; se oculta sobre Contacto y el pie) -->
+    <a
+      class="wa-float"
+      data-whatsapp
+      target="_blank"
+      rel="noopener"
+      href="#contacto"
+      aria-label="Escribinos por WhatsApp"
+      hidden
+    >
+      <svg class="icon" aria-hidden="true"><use href="#i-chat" /></svg>
+    </a>
 
-  <!-- Botón flotante de WhatsApp (solo celular; se oculta sobre Contacto y el pie) -->
-  <a class="wa-float" data-whatsapp target="_blank" rel="noopener" href="#contacto" aria-label="Escribinos por WhatsApp" hidden>
-    <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
-  </a>
-
-  <script src="js/main.js" defer></script>
-</body>
+    <script src="js/main.js" defer></script>
+  </body>
 </html>
