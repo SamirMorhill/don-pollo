@@ -387,7 +387,6 @@ html:not(.js) .menu-toggle { display: none; }
   .menu-toggle { display: none; }
   .js .nav, html:not(.js) .nav { position: static; display: block; order: 0; width: auto; background: none; border: 0; padding: 0; margin-left: auto; margin-right: 8px; }
   .nav__list { display: flex; gap: 20px; }
-  .brand { font-size: 1.875rem; }
 
   .hero__inner { flex-direction: row; align-items: center; gap: 56px; padding-top: 72px; padding-bottom: 88px; }
   .hero__text { flex: 1 1 0; gap: 22px; }
