@@ -61,7 +61,7 @@ En `index.html`, sección "PRODUCTOS", cada foto es un `<li class="carousel__sli
 
 1. Guardá la foto en `img/` en formato **WebP**, de unos 1100 px de ancho (liviana, idealmente menos de 100 KB).
 2. Copiá un `<li>` existente, cambiá `src`, `width`, `height` (medidas reales), `alt` y el texto del `caption`.
-3. Actualizá el `aria-label="1 de 4"` de cada diapositiva.
+3. Actualizá el `aria-label="1 de 7"` de cada diapositiva.
 
 Los puntos y las flechas se arman solos.
 
