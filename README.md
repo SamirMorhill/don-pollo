@@ -19,8 +19,6 @@ Página de una sola pantalla larga para la pollería **Don Pollo**. Hecha con HT
 
 | Dónde | Qué falta |
 |---|---|
-| `js/main.js` → `CONFIG.whatsappNumber` | Número de WhatsApp (ver abajo) |
-| `js/main.js` → `CONFIG.formEndpoint` | Endpoint del formulario (ver sección 4) |
 | `index.html` (varios lugares) | **Ciudad** (título y descripción para buscadores y redes) |
 | `js/main.js` → `CONFIG.social` | Instagram / Facebook (si están vacíos, no se muestran) |
 | `index.html` → `<head>` | Cuando haya dominio: `canonical` y `og:url`. Y en el JSON-LD: `address`, `telephone`, `openingHours` |
@@ -54,7 +52,7 @@ whatsappNumber: '5493815551234', // código de país + área sin 0 + número sin
 whatsappMessage: 'Hola! Vi tu página y quiero consultar por…',
 ```
 
-Ese único dato actualiza **todos** los botones de WhatsApp (menú, inicio, servicios, productos, contacto y el botón flotante). El número no se muestra en pantalla.
+Ese único dato actualiza los dos botones de WhatsApp (sección Contacto y botón flotante). Los demás botones llevan a la sección Contacto. El número no se muestra en pantalla.
 
 ### Fotos del carrusel
 En `index.html`, sección "PRODUCTOS", cada foto es un `<li class="carousel__slide">`. Para agregar una:
@@ -78,25 +76,7 @@ Abrí `index.html` con doble clic, o mejor con un servidor local (por ejemplo la
 
 ## 4. Formulario de contacto
 
-El sitio es estático (no tiene servidor propio), así que el formulario se envía a un servicio externo que lo reenvía por **email al cliente**. El formulario ya incluye validación, mensajes de éxito/error y un campo oculto anti-spam (honeypot).
-
-### Opción A: Formspree (recomendada)
-1. Creá una cuenta en [formspree.io](https://formspree.io) y un formulario nuevo con el **email del cliente**.
-2. Copiá la URL que te da (`https://formspree.io/f/xxxxxxxx`).
-3. Pegala en `js/main.js` → `CONFIG.formEndpoint`.
-4. Confirmá el email que te pide Formspree la primera vez.
-
-### Opción B: Web3Forms
-1. En [web3forms.com](https://web3forms.com) pedí una *Access Key* con el email del cliente.
-2. En `js/main.js` poné:
-   ```js
-   formEndpoint: 'https://api.web3forms.com/submit',
-   formAccessKey: 'TU-ACCESS-KEY',
-   ```
-
-Mientras el endpoint tenga las `XXXX`, el formulario avisa que todavía no está activo y manda a la persona a WhatsApp.
-
-**Probalo siempre**: enviá un mensaje de prueba y revisá que llegue (y mirá la carpeta de spam).
+El formulario no envía nada por su cuenta: al tocar **Enviar por WhatsApp** valida los campos y abre WhatsApp, en el número de `CONFIG.whatsappNumber`, con el nombre y el mensaje ya escritos. La persona confirma el envío dentro de WhatsApp. No necesita cuentas ni servicios externos.
 
 ---
 
@@ -132,7 +112,7 @@ Mientras el endpoint tenga las `XXXX`, el formulario avisa que todavía no está
 ## 7. Lista de control antes de entregar
 
 - [ ] Número de WhatsApp cargado y botón probado desde el celular
-- [ ] Formulario probado (llega el email)
+- [ ] Formulario probado (abre WhatsApp con el mensaje escrito)
 - [ ] Sin textos `COMPLETAR` en la página publicada
 - [ ] Ciudad en `title` y `description`
 - [ ] Probada en celular: sin scroll horizontal, menú y preguntas funcionando con el dedo

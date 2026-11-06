@@ -2,12 +2,9 @@
   'use strict';
 
   var CONFIG = {
-    whatsappNumber: '549XXXXXXXXXX',
+    whatsappNumber: '5493816605495',
 
     whatsappMessage: 'Hola! Vi tu página y quiero consultar por…',
-
-    formEndpoint: 'https://formspree.io/f/XXXXXXXX',
-    formAccessKey: '',
 
     social: {
       Instagram: '',
@@ -146,16 +143,9 @@
     var f = $('#contact-form');
     if (!f) return;
     var status = $('#form-status');
-    var submit = $('button[type="submit"]', f);
 
     var rules = {
       nombre: function (v) { return v.length >= 2 ? '' : 'Escribí tu nombre.'; },
-      contacto: function (v) {
-        var isEmail = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
-        var digits = v.replace(/\D/g, '');
-        var isPhone = /^[\d\s()+\-.]+$/.test(v) && digits.length >= 8;
-        return isEmail || isPhone ? '' : 'Ingresá un email válido o un teléfono (mínimo 8 números).';
-      },
       mensaje: function (v) { return v.length >= 10 ? '' : 'Contanos un poco más (mínimo 10 caracteres).'; }
     };
 
@@ -197,43 +187,15 @@
         return;
       }
 
-      if (f.elements.website && f.elements.website.value) {
-        f.reset();
-        setStatus('¡Listo! Recibimos tu consulta y te respondemos a la brevedad.', 'ok');
-        return;
+      var text = 'Hola! Soy ' + f.elements.nombre.value.trim() + '.\n\n' + f.elements.mensaje.value.trim();
+      var url = 'https://wa.me/' + CONFIG.whatsappNumber + '?text=' + encodeURIComponent(text);
+      var win = window.open(url, '_blank');
+      if (win) {
+        win.opener = null;
+        setStatus('Te abrimos WhatsApp con tu mensaje. Tocá enviar para mandarlo.', 'ok');
+      } else {
+        window.location.href = url;
       }
-
-      if (/X{4,}/.test(CONFIG.formEndpoint)) {
-        setStatus('El formulario todavía no está activo. Escribinos por WhatsApp y te respondemos al toque.', 'error');
-        return;
-      }
-
-      var data = new FormData(f);
-      data.delete('website');
-      if (CONFIG.formAccessKey) {
-        data.append('access_key', CONFIG.formAccessKey);
-        data.append('subject', 'Nueva consulta desde la web de Don Pollo');
-      }
-
-      submit.disabled = true;
-      setStatus('Enviando…', '');
-
-      fetch(CONFIG.formEndpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
-        .then(function (res) {
-          return res.json().catch(function () { return {}; }).then(function (json) {
-            if (res.ok && json.success !== false) return;
-            throw new Error('send_failed');
-          });
-        })
-        .then(function () {
-          f.reset();
-          Object.keys(rules).forEach(function (n) { setError(n, ''); });
-          setStatus('¡Listo! Recibimos tu consulta y te respondemos a la brevedad.', 'ok');
-        })
-        .catch(function () {
-          setStatus('No pudimos enviar el mensaje. Probá de nuevo o escribinos por WhatsApp.', 'error');
-        })
-        .then(function () { submit.disabled = false; });
     });
   })();
 
