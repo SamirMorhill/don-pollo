@@ -69,8 +69,6 @@ button, input, textarea { font: inherit; color: inherit; }
   stroke-linecap: round; stroke-linejoin: round;
 }
 
-.todo { background: rgba(200, 0, 0, 0.12); border-radius: 4px; padding: 0 3px; }
-.section--dark .todo, .section--red .todo { background: rgba(255, 230, 0, 0.2); }
 
 [hidden] { display: none !important; }
 

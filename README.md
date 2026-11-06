@@ -21,12 +21,12 @@ Página de una sola pantalla larga para la pollería **Don Pollo**. Hecha con HT
 |---|---|
 | `js/main.js` → `CONFIG.whatsappNumber` | Número de WhatsApp (ver abajo) |
 | `js/main.js` → `CONFIG.formEndpoint` | Endpoint del formulario (ver sección 4) |
-| `index.html` (varios lugares) | **Ciudad** (título, descripción, etiqueta del inicio), zona de envío, horarios, envíos |
+| `index.html` (varios lugares) | **Ciudad** (título y descripción para buscadores y redes) |
 | `js/main.js` → `CONFIG.social` | Instagram / Facebook (si están vacíos, no se muestran) |
 | `index.html` → `<head>` | Cuando haya dominio: `canonical` y `og:url`. Y en el JSON-LD: `address`, `telephone`, `openingHours` |
 | `robots.txt` | Cuando haya dominio, agregá: `Sitemap: https://TU-DOMINIO.com/sitemap.xml` |
 
-Los textos pendientes están marcados con `<span class="todo">[COMPLETAR …]</span>` y se ven resaltados. Al reemplazarlos, borrá el `span`.
+Los textos pendientes dicen `[COMPLETAR …]`: reemplazalos directamente en `index.html`.
 
 ---
 
