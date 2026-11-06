@@ -51,9 +51,7 @@
     <link rel="preload" as="image" href="img/logo.webp" type="image/webp" />
     <link rel="stylesheet" href="css/styles.css" />
 
-    <script>
-      document.documentElement.classList.add("js");
-    </script>
+    <script src="js/boot.js"></script>
 
     <script type="application/ld+json">
       {
@@ -68,9 +66,9 @@
 
   <body id="top">
     <svg
+      class="svg-sprite"
       width="0"
       height="0"
-      style="position: absolute"
       aria-hidden="true"
       focusable="false"
     >
@@ -551,6 +549,7 @@
                 placeholder="Tu nombre"
                 required
                 minlength="2"
+                maxlength="60"
                 aria-describedby="err-nombre"
               />
               <span class="field__error" id="err-nombre" hidden></span>
@@ -563,6 +562,7 @@
                 placeholder="Contanos qué necesitás"
                 required
                 minlength="10"
+                maxlength="1000"
                 aria-describedby="err-mensaje"
               ></textarea>
               <span class="field__error" id="err-mensaje" hidden></span>

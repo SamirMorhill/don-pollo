@@ -107,6 +107,7 @@ El formulario no envía nada por su cuenta: al tocar **Enviar por WhatsApp** val
 - **Configuración en un solo lugar** (`CONFIG` en `main.js`): el número de WhatsApp se carga una vez y se aplica a todos los botones.
 - **Accesibilidad:** enlace para saltar al contenido, foco visible, etiquetas en el formulario, errores asociados a cada campo (`aria-describedby`), contraste AA y animaciones que respetan `prefers-reduced-motion`.
 - **Rendimiento:** imágenes en WebP con `width`/`height` (sin saltos de diseño), `loading="lazy"` salvo las primeras, íconos SVG en un solo sprite y 2 tipografías con `font-display: swap`.
+- **Seguridad:** `vercel.json` define una CSP estricta sin scripts ni estilos inline. Si agregás un servicio externo o código inline, actualizá la CSP o el navegador lo va a bloquear. `.vercelignore` deja fuera del sitio este README y las imágenes que no se usan.
 - **Botón flotante de WhatsApp:** solo en celular; aparece al pasar el inicio y se esconde sobre Contacto y el pie para no tapar nada.
 
 ## 7. Lista de control antes de entregar

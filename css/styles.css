@@ -41,6 +41,7 @@ body {
   overflow-x: hidden;
 }
 main { background: var(--color-white); }
+.svg-sprite { position: absolute; }
 
 img { max-width: 100%; height: auto; display: block; }
 h1, h2, h3, p, ul, figure { margin: 0; }
