@@ -276,7 +276,6 @@ html:not(.js) .menu-toggle { display: none; }
 .form__status.is-ok { color: #0b6b2b; }
 .form__status.is-error { color: var(--color-red); }
 
-.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
 .site-footer { background: var(--color-black); color: var(--color-white); padding: 36px 0 40px; }
 .footer__inner { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; }

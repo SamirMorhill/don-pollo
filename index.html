@@ -127,21 +127,11 @@
             <li><a href="#productos">Productos</a></li>
             <li><a href="#nosotros">Quiénes somos</a></li>
             <li><a href="#preguntas">Preguntas</a></li>
-            <li><a href="#contacto">Contacto</a></li>
           </ul>
         </nav>
 
         <div class="header__actions">
-          <a
-            class="btn btn--sm btn--yellow"
-            data-whatsapp
-            target="_blank"
-            rel="noopener"
-            href="#contacto"
-          >
-            <svg class="icon" aria-hidden="true"><use href="#i-chat" /></svg>
-            WhatsApp
-          </a>
+          <a class="btn btn--sm btn--yellow" href="#contacto">Contacto</a>
           <button
             class="menu-toggle"
             type="button"
@@ -174,18 +164,7 @@
               vueltas.
             </p>
             <div class="hero__cta">
-              <a
-                class="btn btn--lg btn--dark"
-                data-whatsapp
-                target="_blank"
-                rel="noopener"
-                href="#contacto"
-              >
-                <svg class="icon" aria-hidden="true">
-                  <use href="#i-chat" />
-                </svg>
-                Escribinos por WhatsApp
-              </a>
+              <a class="btn btn--lg btn--dark" href="#contacto">Hacé tu pedido</a>
               <a class="btn btn--lg btn--outline" href="#servicios"
                 >Ver servicios</a
               >
@@ -245,14 +224,6 @@
             </li>
           </ul>
 
-          <a
-            class="btn btn--lg btn--red section__cta"
-            data-whatsapp
-            target="_blank"
-            rel="noopener"
-            href="#contacto"
-            >Consultar por WhatsApp</a
-          >
         </div>
       </section>
 
@@ -436,13 +407,8 @@
           ></div>
 
           <div data-reveal>
-            <a
-              class="btn btn--lg btn--dark section__cta"
-              data-whatsapp
-              target="_blank"
-              rel="noopener"
-              href="#contacto"
-              >Consultar por WhatsApp</a
+            <a class="btn btn--lg btn--dark section__cta" href="#contacto"
+              >Hacé tu consulta</a
             >
           </div>
         </div>
@@ -561,8 +527,8 @@
               ¿Hacemos tu pedido?
             </h2>
             <p class="contact__lead">
-              La forma más rápida es WhatsApp. También podés dejarnos tu mensaje
-              en el formulario.
+              Escribinos directo o dejá tu mensaje en el formulario: se abre
+              WhatsApp con todo listo para enviar.
             </p>
             <a
               class="btn btn--lg btn--yellow btn--bordered"
@@ -591,18 +557,6 @@
               <span class="field__error" id="err-nombre" hidden></span>
             </label>
             <label class="field">
-              <span>Email o teléfono</span>
-              <input
-                type="text"
-                name="contacto"
-                autocomplete="off"
-                placeholder="Para responderte"
-                required
-                aria-describedby="err-contacto"
-              />
-              <span class="field__error" id="err-contacto" hidden></span>
-            </label>
-            <label class="field">
               <span>Mensaje</span>
               <textarea
                 name="mensaje"
@@ -615,19 +569,8 @@
               <span class="field__error" id="err-mensaje" hidden></span>
             </label>
 
-            <div class="hp" aria-hidden="true">
-              <label
-                >No completar este campo
-                <input
-                  type="text"
-                  name="website"
-                  tabindex="-1"
-                  autocomplete="off"
-              /></label>
-            </div>
-
             <button class="btn btn--lg btn--dark" type="submit">
-              Enviar consulta
+              Enviar por WhatsApp
             </button>
             <p
               class="form__status"
