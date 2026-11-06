@@ -21,7 +21,7 @@ Página de una sola pantalla larga para la pollería **Don Pollo**. Hecha con HT
 |---|---|
 | `js/main.js` → `CONFIG.whatsappNumber` | Número de WhatsApp (ver abajo) |
 | `js/main.js` → `CONFIG.formEndpoint` | Endpoint del formulario (ver sección 4) |
-| `index.html` (varios lugares) | **Ciudad** (título, descripción, etiqueta del inicio), zona de envío, historia del local, años de experiencia, zona de atención, horarios, envíos, línea sobre la producción de la casa, un producto extra en "Pollos y derivados" |
+| `index.html` (varios lugares) | **Ciudad** (título, descripción, etiqueta del inicio), zona de envío, historia del local, años de experiencia, zona de atención, horarios, envíos |
 | `index.html` → sección "Quiénes somos" | Foto del local o del equipo |
 | `js/main.js` → `CONFIG.social` | Instagram / Facebook (si están vacíos, no se muestran) |
 | `index.html` → `<head>` | Cuando haya dominio: `canonical` y `og:url`. Y en el JSON-LD: `address`, `telephone`, `openingHours` |
@@ -61,7 +61,7 @@ En `index.html`, sección "PRODUCTOS", cada foto es un `<li class="carousel__sli
 
 1. Guardá la foto en `img/` en formato **WebP**, de unos 1100 px de ancho (liviana, idealmente menos de 100 KB).
 2. Copiá un `<li>` existente, cambiá `src`, `width`, `height` (medidas reales), `alt` y el texto del `caption`.
-3. Actualizá el `aria-label="1 de 7"` de cada diapositiva.
+3. Actualizá el `aria-label="1 de 8"` de cada diapositiva.
 
 Los puntos y las flechas se arman solos.
 
