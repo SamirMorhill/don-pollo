@@ -98,7 +98,6 @@
         <path d="M9 6l6 6-6 6" />
       </symbol>
       <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" /></symbol>
-      <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6" /></symbol>
       <symbol id="i-menu" viewBox="0 0 24 24">
         <path d="M4 7h16M4 12h16M4 17h16" />
       </symbol>
@@ -584,17 +583,62 @@
     </main>
 
     <footer class="site-footer">
-      <div class="container footer__inner">
-        <p class="display footer__brand">DON POLLO</p>
-        <ul class="footer__social" data-social hidden></ul>
-        <p class="footer__copy">
-          © <span data-year>2026</span> Don Pollo · Todos los derechos
-          reservados
-        </p>
-        <a class="btn btn--sm btn--ghost" href="#top">
-          Volver arriba
-          <svg class="icon" aria-hidden="true"><use href="#i-up" /></svg>
-        </a>
+      <div class="container footer__grid">
+        <div class="footer__col footer__col--brand">
+          <img
+            class="footer__logo"
+            src="img/logooriginal.png"
+            width="500"
+            height="500"
+            loading="lazy"
+            alt="Logo de Don Pollo"
+          />
+          <p class="footer__tagline">Pollo fresco para tu mesa, todos los días.</p>
+        </div>
+
+        <div class="footer__col">
+          <h2 class="display footer__title">Información</h2>
+          <dl class="footer__info">
+            <div>
+              <dt>Dirección</dt>
+              <dd>Caseros 940, Alderetes, Tucumán</dd>
+            </div>
+            <div>
+              <dt>Horarios</dt>
+              <dd>Lunes a domingo de 09:00 a 14:00 hs</dd>
+              <dd>Lunes a sábado de 19:00 a 22:00 hs</dd>
+            </div>
+            <div>
+              <dt>WhatsApp</dt>
+              <dd>+54 9 381 660-5495</dd>
+            </div>
+          </dl>
+          <ul class="footer__social" data-social hidden></ul>
+        </div>
+
+        <div class="footer__col">
+          <h2 class="display footer__title">Ubicación</h2>
+          <iframe
+            class="footer__map"
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d201.3956949827075!2d-65.14095851728278!3d-26.8147572485938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2sar!4v1793929600415!5m2!1ses!2sar"
+            title="Mapa con la ubicación de Don Pollo en Caseros 940, Alderetes"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+          ></iframe>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <div class="footer__legal">
+          <p class="footer__copy">
+            © <span data-year>2026</span> Don Pollo · Todos los derechos
+            reservados
+          </p>
+          <p class="footer__copy">
+            Desarrollado por <strong>MORHILL</strong> · Desarrollo web &amp; apps
+          </p>
+        </div>
       </div>
     </footer>
 
