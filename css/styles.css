@@ -14,7 +14,7 @@
   --radius: 22px;
   --radius-pill: 999px;
   --border: 3px solid var(--color-black);
-  --header-h: 72px;
+  --header-h: 80px;
   --logo-size: 84px;
   --tap: 44px;
 
@@ -37,9 +37,10 @@ body {
   font-size: 1rem;
   line-height: 1.5;
   color: var(--color-black);
-  background: var(--color-white);
+  background: var(--color-black);
   overflow-x: hidden;
 }
+main { background: var(--color-white); }
 
 img { max-width: 100%; height: auto; display: block; }
 h1, h2, h3, p, ul, figure { margin: 0; }
@@ -99,7 +100,8 @@ button, input, textarea { font: inherit; color: inherit; }
 
 .site-header {
   position: sticky; top: 0; z-index: 50;
-  background: var(--color-black); color: var(--color-white);
+  background: rgba(20, 20, 20, 0.85); color: var(--color-white);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
 }
 .header__inner {
   position: relative; display: flex; align-items: center; justify-content: space-between;
@@ -333,7 +335,7 @@ html:not(.js) .menu-toggle { display: none; }
 }
 
 @media (min-width: 900px) {
-  :root { --header-h: 96px; --logo-size: 112px; }
+  :root { --header-h: 108px; --logo-size: 112px; }
   .section { padding: 88px 0 80px; }
   .section__title { font-size: 3rem; }
 
