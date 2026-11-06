@@ -225,13 +225,10 @@ html:not(.js) .menu-toggle { display: none; }
 .carousel__dot[aria-current="true"]::before { width: 24px; background: var(--color-red); }
 
 .about { display: grid; gap: 16px; }
-.about__photo {
-  min-height: 200px; border: 3px dashed var(--color-yellow); border-radius: var(--radius);
-  display: flex; align-items: center; justify-content: center; text-align: center;
-  padding: 0 24px; color: var(--color-yellow); font-weight: 800;
-}
+.about__photo { min-width: 0; }
+.about__photo img { display: block; width: 100%; height: auto; border: 3px solid var(--color-yellow); border-radius: var(--radius); }
 .about__text { display: flex; flex-direction: column; gap: 16px; color: #f1f1f1; }
-.about__text .section__title { margin-bottom: 0; }
+.about__head .section__title { margin-bottom: 0; }
 .checks { display: flex; flex-direction: column; gap: 12px; margin-top: 4px; }
 .checks li { display: flex; gap: 12px; align-items: flex-start; }
 .checks .icon {
@@ -362,8 +359,10 @@ html:not(.js) .menu-toggle { display: none; }
   .carousel__btn--prev { left: 20px; }
   .carousel__btn--next { right: 20px; }
 
-  .about { grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
-  .about__photo { min-height: 340px; border-radius: 28px; }
+  .about { gap: 28px; }
+  .about__text { display: grid; grid-template-columns: 1.2fr 1fr; column-gap: 56px; row-gap: 16px; }
+  .about__text .checks { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+  .about__photo img { border-radius: 28px; }
 
   .faq summary { min-height: 64px; padding: 12px 24px; font-size: 1.125rem; }
   .faq details p { padding: 12px 24px 22px; }

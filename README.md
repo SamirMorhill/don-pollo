@@ -21,8 +21,7 @@ Página de una sola pantalla larga para la pollería **Don Pollo**. Hecha con HT
 |---|---|
 | `js/main.js` → `CONFIG.whatsappNumber` | Número de WhatsApp (ver abajo) |
 | `js/main.js` → `CONFIG.formEndpoint` | Endpoint del formulario (ver sección 4) |
-| `index.html` (varios lugares) | **Ciudad** (título, descripción, etiqueta del inicio), zona de envío, historia del local, años de experiencia, zona de atención, horarios, envíos |
-| `index.html` → sección "Quiénes somos" | Foto del local o del equipo |
+| `index.html` (varios lugares) | **Ciudad** (título, descripción, etiqueta del inicio), zona de envío, horarios, envíos |
 | `js/main.js` → `CONFIG.social` | Instagram / Facebook (si están vacíos, no se muestran) |
 | `index.html` → `<head>` | Cuando haya dominio: `canonical` y `og:url`. Y en el JSON-LD: `address`, `telephone`, `openingHours` |
 | `robots.txt` | Cuando haya dominio, agregá: `Sitemap: https://TU-DOMINIO.com/sitemap.xml` |
@@ -67,13 +66,7 @@ En `index.html`, sección "PRODUCTOS", cada foto es un `<li class="carousel__sli
 Los puntos y las flechas se arman solos.
 
 ### Foto del local
-En `index.html`, sección "Quiénes somos", reemplazá el `<div class="about__photo">…</div>` por:
-
-```html
-<img class="about__img" src="img/local.webp" width="800" height="600" loading="lazy" alt="Frente del local de Don Pollo">
-```
-
-y agregá en `styles.css`: `.about__img { width: 100%; border: 3px solid var(--color-yellow); border-radius: var(--radius); }`
+En `index.html`, sección "Quiénes somos", la foto es el `<img>` dentro de `<div class="about__photo">`. Para cambiarla, guardá la nueva en `img/` en formato **WebP** y actualizá `src`, `width`, `height` (medidas reales) y `alt`.
 
 ---
 

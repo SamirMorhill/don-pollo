@@ -459,36 +459,42 @@
         aria-labelledby="nosotros-title"
       >
         <div class="container about">
-          <div
-            class="about__photo"
-            data-reveal="left"
-            role="img"
-            aria-label="Espacio reservado para una foto del local o del equipo"
-          >
-            <span class="todo">Foto del local o del equipo [COMPLETAR]</span>
-          </div>
-          <div class="about__text" data-reveal="right">
-            <p class="eyebrow eyebrow--yellow">Quiénes somos</p>
+          <div class="about__head">
+            <p class="eyebrow eyebrow--yellow" data-reveal>Quiénes somos</p>
             <h2
               class="display section__title section__title--yellow"
               id="nosotros-title"
+              data-reveal
             >
               Una pollería cerca tuyo
             </h2>
+          </div>
+          <div class="about__photo" data-reveal="left">
+            <img
+              src="img/local-dia.webp"
+              width="1100"
+              height="618"
+              loading="lazy"
+              alt="Frente de Don Pollo de día, con la parrilla y los pollos en la vereda"
+            />
+          </div>
+          <div class="about__text" data-reveal="right">
             <p>
-              Somos Don Pollo.
-              <span class="todo"
-                >[COMPLETAR: contá en 2 a 4 líneas la historia del local y cómo
-                atienden]</span
-              >. Producto fresco y trato cercano.
+              Somos Don Pollo, una pollería de Alderetes con 5 años en el rubro.
+              Todos los días trabajamos para que lleves pollo fresco a tu mesa,
+              junto con hamburguesas, albóndigas y kipes elaborados por nosotros
+              en el local.
+            </p>
+            <p>
+              Nos gusta atender de cerca: nos escribís por WhatsApp, armamos tu
+              pedido y lo tenés listo sin vueltas.
             </p>
             <ul class="checks">
               <li>
                 <svg class="icon" aria-hidden="true">
                   <use href="#i-check" /></svg
                 ><span
-                  ><strong>Experiencia:</strong>
-                  <span class="todo">[COMPLETAR]</span> años en el rubro.</span
+                  ><strong>Experiencia:</strong> 5 años en el rubro.</span
                 >
               </li>
               <li>
@@ -503,8 +509,8 @@
                 <svg class="icon" aria-hidden="true">
                   <use href="#i-check" /></svg
                 ><span
-                  ><strong>Zona de atención:</strong>
-                  <span class="todo">[COMPLETAR barrio o ciudad]</span>.</span
+                  ><strong>Zona de atención:</strong> Caseros 940,
+                  Alderetes.</span
                 >
               </li>
             </ul>
