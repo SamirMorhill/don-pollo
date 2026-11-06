@@ -25,6 +25,7 @@ Página de una sola pantalla larga para la pollería **Don Pollo**. Hecha con HT
 | `index.html` → sección "Quiénes somos" | Foto del local o del equipo |
 | `js/main.js` → `CONFIG.social` | Instagram / Facebook (si están vacíos, no se muestran) |
 | `index.html` → `<head>` | Cuando haya dominio: `canonical` y `og:url`. Y en el JSON-LD: `address`, `telephone`, `openingHours` |
+| `robots.txt` | Cuando haya dominio, agregá: `Sitemap: https://TU-DOMINIO.com/sitemap.xml` |
 
 Los textos pendientes están marcados con `<span class="todo">[COMPLETAR …]</span>` y se ven resaltados. Al reemplazarlos, borrá el `span`.
 
@@ -33,7 +34,7 @@ Los textos pendientes están marcados con `<span class="todo">[COMPLETAR …]</s
 ## 2. Cómo editar
 
 ### Textos
-Todo el contenido está en `index.html`, ordenado por secciones con comentarios (`<!-- ============ 3. SERVICIOS ============ -->`). Cambiá el texto entre las etiquetas y no toques los atributos (`class`, `id`, `aria-*`).
+Todo el contenido está en `index.html`, ordenado por secciones (`<section id="servicios">`, `<section id="productos">`, etc.). Cambiá el texto entre las etiquetas y no toques los atributos (`class`, `id`, `aria-*`).
 
 ### Colores y medidas
 Al inicio de `css/styles.css`, en `:root`:

@@ -1,48 +1,26 @@
-/* =====================================================================
-   DON POLLO · Landing Page Esencial
-   Estilos mobile-first (se diseña para 360 px y se amplía con min-width).
-
-   ÍNDICE
-   1. Variables de marca (cambiá colores y medidas acá)
-   2. Base y utilidades
-   3. Botones
-   4. Navegación
-   5. Hero
-   6. Secciones: servicios, productos, nosotros, preguntas, contacto
-   7. Pie y botón flotante
-   8. Animaciones (respetan prefers-reduced-motion)
-   9. Tablet y escritorio
-   ===================================================================== */
-
-/* ---------- 1. VARIABLES DE MARCA ---------- */
 :root {
-  /* Colores (tomados del logo) */
-  --color-yellow: #FFE600;      /* principal */
-  --color-yellow-soft: #FFF7B8; /* fondo suave de Productos */
-  --color-red: #C80000;         /* acento (6:1 sobre blanco, AA) */
-  --color-black: #141414;       /* texto y bordes */
+  --color-yellow: #FFE600;
+  --color-yellow-soft: #FFF7B8;
+  --color-red: #C80000;
+  --color-black: #141414;
   --color-white: #FFFFFF;
-  --color-muted: #3D3D3D;       /* texto secundario sobre claro */
+  --color-muted: #3D3D3D;
 
-  /* Tipografías */
   --font-display: 'Lilita One', 'Nunito', system-ui, sans-serif;
   --font-body: 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
-  /* Medidas */
   --container: 1120px;
   --gutter: 20px;
   --radius: 22px;
   --radius-pill: 999px;
   --border: 3px solid var(--color-black);
   --header-h: 72px;
-  --logo-size: 84px;           /* tamaño del logo en el navbar */
-  --tap: 44px;                  /* alto mínimo de botones */
+  --logo-size: 84px;
+  --tap: 44px;
 
-  /* Color del contorno de foco (cambia sobre fondos oscuros) */
   --focus: var(--color-black);
 }
 
-/* ---------- 2. BASE Y UTILIDADES ---------- */
 *, *::before, *::after { box-sizing: border-box; }
 
 html {
@@ -56,7 +34,7 @@ html {
 body {
   margin: 0;
   font-family: var(--font-body);
-  font-size: 1rem;              /* 16 px */
+  font-size: 1rem;
   line-height: 1.5;
   color: var(--color-black);
   background: var(--color-white);
@@ -73,7 +51,6 @@ button, input, textarea { font: inherit; color: inherit; }
 .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); }
 .container--narrow { max-width: 820px; }
 
-/* Foco visible para quienes navegan con teclado */
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 .section--dark, .section--red, .site-footer, .site-header { --focus: var(--color-yellow); }
 .section--red .form { --focus: var(--color-black); }
@@ -91,14 +68,11 @@ button, input, textarea { font: inherit; color: inherit; }
   stroke-linecap: round; stroke-linejoin: round;
 }
 
-/* Texto pendiente de completar (buscá "COMPLETAR" en el HTML) */
 .todo { background: rgba(200, 0, 0, 0.12); border-radius: 4px; padding: 0 3px; }
 .section--dark .todo, .section--red .todo { background: rgba(255, 230, 0, 0.2); }
 
-/* Elementos que se llenan con JS: ocultos hasta entonces */
 [hidden] { display: none !important; }
 
-/* ---------- 3. BOTONES ---------- */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 10px;
   min-height: var(--tap); padding: 0 22px;
@@ -123,7 +97,6 @@ button, input, textarea { font: inherit; color: inherit; }
 .btn:active { transform: translateY(0); }
 .btn:disabled, .btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
 
-/* ---------- 4. NAVEGACIÓN ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 50;
   background: var(--color-black); color: var(--color-white);
@@ -133,13 +106,11 @@ button, input, textarea { font: inherit; color: inherit; }
   gap: 8px; height: var(--header-h);
 }
 .brand { display: flex; align-items: center; min-height: var(--tap); flex: none; }
-/* Los márgenes negativos descuentan el borde transparente del PNG: la caja del logo mide lo que se ve */
 .brand__logo {
   width: var(--logo-size); height: var(--logo-size); flex: none;
   margin: calc(var(--logo-size) * -0.136) calc(var(--logo-size) * -0.018) calc(var(--logo-size) * -0.078) calc(var(--logo-size) * -0.056);
 }
 .header__actions { display: flex; align-items: center; gap: 8px; }
-/* Celulares muy angostos: el logo cede espacio para que todo siga en una línea */
 @media (max-width: 340px) {
   :root { --logo-size: 62px; }
 }
@@ -157,7 +128,6 @@ button, input, textarea { font: inherit; color: inherit; }
 .nav__list a { display: flex; align-items: center; min-height: var(--tap); font-weight: 800; white-space: nowrap; }
 .nav__list a:hover { color: var(--color-yellow); }
 
-/* Con JS: menú plegable en celular. Sin JS: los enlaces se muestran siempre. */
 .js .nav {
   position: absolute; left: 0; right: 0; top: 100%;
   background: var(--color-black); border-top: 1px solid #333;
@@ -171,7 +141,6 @@ html:not(.js) .nav { order: 3; width: 100%; }
 html:not(.js) .nav__list { display: flex; flex-wrap: wrap; gap: 4px 16px; }
 html:not(.js) .menu-toggle { display: none; }
 
-/* ---------- 5. HERO ---------- */
 .hero { background: var(--color-yellow); }
 .hero__inner { display: flex; flex-direction: column; gap: 28px; padding-top: 28px; padding-bottom: 48px; }
 .hero__text { display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
@@ -194,7 +163,6 @@ html:not(.js) .menu-toggle { display: none; }
 }
 .hero__logo img { width: 100%; height: 100%; object-fit: contain; }
 
-/* ---------- 6. SECCIONES ---------- */
 .section { padding: 56px 0 52px; }
 .section--tint { background: var(--color-yellow-soft); }
 .section--dark { background: var(--color-black); color: var(--color-white); }
@@ -207,7 +175,6 @@ html:not(.js) .menu-toggle { display: none; }
 .section__lead { color: var(--color-muted); margin: -6px 0 22px; max-width: 60ch; }
 .section__cta { margin-top: 22px; width: 100%; }
 
-/* Servicios */
 .cards { display: grid; gap: 16px; }
 .card {
   display: grid; grid-template-columns: auto 1fr; column-gap: 14px; row-gap: 2px; align-items: start;
@@ -222,7 +189,6 @@ html:not(.js) .menu-toggle { display: none; }
 .card h3 { font-size: 1.1875rem; font-weight: 800; line-height: 1.3; }
 .card p { color: var(--color-muted); }
 
-/* Carrusel */
 .carousel { position: relative; border: var(--border); border-radius: var(--radius); box-shadow: 6px 6px 0 var(--color-black); overflow: hidden; background: var(--color-black); }
 .carousel__track {
   display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
@@ -258,7 +224,6 @@ html:not(.js) .menu-toggle { display: none; }
 }
 .carousel__dot[aria-current="true"]::before { width: 24px; background: var(--color-red); }
 
-/* Quiénes somos */
 .about { display: grid; gap: 16px; }
 .about__photo {
   min-height: 200px; border: 3px dashed var(--color-yellow); border-radius: var(--radius);
@@ -274,7 +239,6 @@ html:not(.js) .menu-toggle { display: none; }
   background: var(--color-yellow); color: var(--color-black); stroke-width: 3.2; margin-top: 1px;
 }
 
-/* Preguntas frecuentes (details/summary) */
 .faq { display: flex; flex-direction: column; gap: 12px; }
 .faq details { border: var(--border); border-radius: 18px; overflow: hidden; background: var(--color-white); }
 .faq summary {
@@ -295,7 +259,6 @@ html:not(.js) .menu-toggle { display: none; }
 .faq details[open] summary:hover { background: var(--color-yellow); }
 .faq details p { padding: 12px 16px 16px; color: var(--color-muted); }
 
-/* Contacto */
 .contact { display: grid; gap: 22px; }
 .contact__text { display: flex; flex-direction: column; gap: 18px; align-items: flex-start; }
 .contact__title { font-size: 2.375rem; line-height: 1.05; }
@@ -316,10 +279,8 @@ html:not(.js) .menu-toggle { display: none; }
 .form__status.is-ok { color: #0b6b2b; }
 .form__status.is-error { color: var(--color-red); }
 
-/* Honeypot anti-spam: fuera de pantalla (no usar display:none, algunos bots lo detectan) */
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
-/* ---------- 7. PIE Y BOTÓN FLOTANTE ---------- */
 .site-footer { background: var(--color-black); color: var(--color-white); padding: 36px 0 40px; }
 .footer__inner { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; }
 .footer__brand { font-size: 1.875rem; color: var(--color-yellow); }
@@ -340,32 +301,26 @@ html:not(.js) .menu-toggle { display: none; }
 .wa-float .icon { width: 28px; height: 28px; }
 .wa-float.is-visible { opacity: 1; transform: none; pointer-events: auto; }
 
-/* ---------- 8. ANIMACIONES ---------- */
-/* .reveal-on la agrega main.js: si el script no carga, nada queda oculto */
 @media (prefers-reduced-motion: no-preference) {
-  .reveal-on .section { overflow-x: clip; } /* las entradas laterales no generan scroll horizontal */
+  .reveal-on .section { overflow-x: clip; }
   .reveal-on [data-reveal] { opacity: 0; transform: translateY(32px); }
   .reveal-on [data-reveal="zoom"] { transform: scale(0.94); }
-  /* La transición va solo en la entrada: así ocultarlo al cargar es instantáneo */
   .reveal-on [data-reveal].is-visible {
     opacity: 1; transform: none;
     transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
     transition-delay: var(--reveal-delay, 0s);
   }
 
-  /* Escalonado: los elementos de un mismo grupo entran uno tras otro */
   .section__title, .cards .card:nth-child(2), .faq details:nth-child(2) { --reveal-delay: 0.08s; }
   .section__lead, .cards .card:nth-child(3), .faq details:nth-child(3) { --reveal-delay: 0.16s; }
   .cards .card:nth-child(4), .faq details:nth-child(4) { --reveal-delay: 0.24s; }
   .faq details:nth-child(n+5) { --reveal-delay: 0.32s; }
 }
-/* En escritorio, las columnas de Quiénes somos y Contacto entran desde los lados */
 @media (prefers-reduced-motion: no-preference) and (min-width: 900px) {
   .reveal-on [data-reveal="left"] { transform: translateX(-48px); }
   .reveal-on [data-reveal="right"] { transform: translateX(48px); --reveal-delay: 0.1s; }
   .reveal-on [data-reveal].is-visible { transform: none; }
 }
-/* Al imprimir se ve todo, aunque no se haya hecho scroll */
 @media print {
   [data-reveal] { opacity: 1 !important; transform: none !important; }
 }
@@ -373,7 +328,6 @@ html:not(.js) .menu-toggle { display: none; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 
-/* ---------- 9. TABLET Y ESCRITORIO ---------- */
 @media (min-width: 640px) {
   :root { --gutter: 32px; }
   .hero__cta { flex-direction: row; flex-wrap: wrap; width: auto; }
@@ -386,7 +340,6 @@ html:not(.js) .menu-toggle { display: none; }
   .section { padding: 88px 0 80px; }
   .section__title { font-size: 3rem; }
 
-  /* Menú en línea (sin hamburguesa) */
   .menu-toggle { display: none; }
   .js .nav, html:not(.js) .nav { position: static; display: block; order: 0; width: auto; background: none; border: 0; padding: 0; margin-left: auto; margin-right: 8px; }
   .nav__list { display: flex; gap: 20px; }
@@ -422,6 +375,5 @@ html:not(.js) .menu-toggle { display: none; }
 
   .footer__inner { flex-direction: row; flex-wrap: wrap; justify-content: space-between; gap: 16px 32px; }
 
-  /* El botón flotante es solo para celular */
   .wa-float { display: none; }
 }

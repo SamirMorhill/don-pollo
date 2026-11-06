@@ -4,16 +4,13 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- SEO: reemplazá [COMPLETAR ciudad] por la ciudad real en title, description y og:* -->
     <title>Don Pollo | Pollería</title>
     <meta
       name="description"
       content="Don Pollo, pollería en [COMPLETAR ciudad]. Pollo fresco, cortes a pedido y producción propia: hamburguesas, albóndigas y kipes de pollo. Pedí por WhatsApp."
     />
     <meta name="theme-color" content="#141414" />
-    <!-- Cuando tengas dominio, agregá: <link rel="canonical" href="https://TU-DOMINIO.com/"> y og:url -->
 
-    <!-- Open Graph / Twitter Card (para compartir en WhatsApp, Facebook, etc.) -->
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_AR" />
     <meta property="og:site_name" content="Don Pollo" />
@@ -40,12 +37,10 @@
     />
     <meta name="twitter:image" content="img/og-image.jpg" />
 
-    <!-- Favicon -->
     <link rel="icon" href="img/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png" />
     <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
 
-    <!-- Tipografías (2 familias, pocos pesos, font-display: swap) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -56,12 +51,10 @@
     <link rel="preload" as="image" href="img/logo.webp" type="image/webp" />
     <link rel="stylesheet" href="css/styles.css" />
 
-    <!-- Marca "js" para que el CSS active menú plegable y animaciones solo si hay JavaScript -->
     <script>
       document.documentElement.classList.add("js");
     </script>
 
-    <!-- Datos estructurados: SOLO datos reales. Agregá address, telephone y openingHours cuando los tengas. -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -74,7 +67,6 @@
   </head>
 
   <body id="top">
-    <!-- Íconos (sprite SVG reutilizable) -->
     <svg
       width="0"
       height="0"
@@ -117,7 +109,6 @@
 
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <!-- ============ 1. NAVEGACIÓN ============ -->
     <header class="site-header">
       <div class="container header__inner">
         <a class="brand" href="#top" aria-label="Don Pollo, ir al inicio">
@@ -170,7 +161,6 @@
     </header>
 
     <main id="contenido">
-      <!-- ============ 2. INICIO (HERO) ============ -->
       <section class="hero" aria-labelledby="hero-title">
         <div class="container hero__inner">
           <div class="hero__text">
@@ -215,7 +205,6 @@
         </div>
       </section>
 
-      <!-- ============ 3. SERVICIOS ============ -->
       <section class="section" id="servicios" aria-labelledby="servicios-title">
         <div class="container">
           <p class="eyebrow" data-reveal>Servicios</p>
@@ -272,7 +261,6 @@
         </div>
       </section>
 
-      <!-- ============ PRODUCTOS (carrusel + listas) ============ -->
       <section
         class="section section--tint"
         id="productos"
@@ -288,7 +276,6 @@
             casa.
           </p>
 
-          <!-- Carrusel: scroll-snap nativo (funciona deslizando aunque falle el JS); main.js agrega flechas y puntos -->
           <div
             class="carousel"
             data-reveal="zoom"
@@ -425,7 +412,6 @@
                 <p class="carousel__caption">Supremas en tu mesa</p>
               </li>
             </ul>
-            <!-- main.js completa los controles -->
             <div class="carousel__controls" hidden>
               <button
                 class="carousel__btn carousel__btn--prev"
@@ -467,14 +453,12 @@
         </div>
       </section>
 
-      <!-- ============ 4. QUIÉNES SOMOS ============ -->
       <section
         class="section section--dark"
         id="nosotros"
         aria-labelledby="nosotros-title"
       >
         <div class="container about">
-          <!-- Reemplazá este recuadro por la foto: <img src="img/local.webp" width="…" height="…" loading="lazy" alt="…"> -->
           <div
             class="about__photo"
             data-reveal="left"
@@ -528,7 +512,6 @@
         </div>
       </section>
 
-      <!-- ============ 5. PREGUNTAS FRECUENTES ============ -->
       <section class="section" id="preguntas" aria-labelledby="preguntas-title">
         <div class="container container--narrow">
           <p class="eyebrow" data-reveal>Preguntas frecuentes</p>
@@ -536,7 +519,6 @@
             Antes de escribirnos
           </h2>
 
-          <!-- Acordeón nativo <details name="faq">: se abre con teclado (Enter/Espacio) y toque, y solo uno a la vez -->
           <div class="faq">
             <details data-reveal name="faq" open>
               <summary>¿Cómo hago mi pedido?</summary>
@@ -570,7 +552,6 @@
         </div>
       </section>
 
-      <!-- ============ 6. CONTACTO ============ -->
       <section
         class="section section--red"
         id="contacto"
@@ -636,7 +617,6 @@
               <span class="field__error" id="err-mensaje" hidden></span>
             </label>
 
-            <!-- Honeypot anti-spam: los humanos no lo ven; los bots lo completan -->
             <div class="hp" aria-hidden="true">
               <label
                 >No completar este campo
@@ -662,7 +642,6 @@
       </section>
     </main>
 
-    <!-- ============ 7. PIE DE PÁGINA ============ -->
     <footer class="site-footer">
       <div class="container footer__inner">
         <p class="display footer__brand">DON POLLO</p>
@@ -678,7 +657,6 @@
       </div>
     </footer>
 
-    <!-- Botón flotante de WhatsApp (solo celular; se oculta sobre Contacto y el pie) -->
     <a
       class="wa-float"
       data-whatsapp
